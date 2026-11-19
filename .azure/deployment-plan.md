@@ -11,8 +11,8 @@ implementation updates take precedence over earlier approval gates.
 
 ## Azure context
 
-- Subscription: `63b98714-aef9-4a1c-8018-418058e84bf7`
-- Tenant: `16b3c013-d300-468d-ac64-7eda0820b6d3`
+- Subscription: `<your-subscription-id>`
+- Tenant: `<your-tenant-id>`
 - Region: `eastus2`
 - Proposed dedicated resource group: `rg-moneyprinterturbo-poc-eus2`
 - Existing shared Foundry and Speech resources: Entra authentication only;
@@ -58,7 +58,7 @@ container fonts must be open licensed.
   prevents uncertain calls from being replayed. SDK/HTTP automatic paid retries
   are disabled. Explicitly recovered safe stages consume existing checkpoints.
 - Entra application registration created for this app, client ID
-  `b4b51b4d-4686-4518-b097-503481e46c57`, single-tenant. Runtime remains internal
+  `<your-entra-client-id>`, single-tenant. Runtime remains internal
   until callback, client secret, authentication and OID authorization checks pass.
 - Built-in EasyAuth protects all routes, including Streamlit media, using
   `defaultAuthorizationPolicy.allowedPrincipals.identities`. Streamlit also checks
