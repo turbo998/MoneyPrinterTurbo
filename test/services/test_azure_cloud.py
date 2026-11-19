@@ -34,8 +34,8 @@ from app.services.azure_auth import azure_endpoint
 from app.services.azure_speech import duration_ticks
 from webui.cloud import principal
 
-USER = "8922ff53-3609-44a8-92f0-fc46c7826929"
-TENANT = "16b3c013-d300-468d-ac64-7eda0820b6d3"
+USER = "00000000-0000-0000-0000-000000000001"
+TENANT = "00000000-0000-0000-0000-000000000002"
 ID = "7382c3f9-8996-460a-8b23-126543ebdd24"
 
 
